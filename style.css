@@ -125,3 +125,9 @@ footer .sp{margin-right:auto}
 .doc h1{font:500 40px var(--display);margin:0 0 10px}
 .doc h2{font-size:26px;margin:36px 0 10px}
 .doc p,.doc li{color:var(--ink-soft)}
+
+/* Steam-Logo: Valve-Vorgaben – unverändert, mind. 50 px hoch, frei stehend */
+.steam-logo{display:block;width:max-content;line-height:0;margin:20px 0}
+.steam-logo img{display:block;height:52px;width:auto}
+.steam-logo:focus-visible{outline:2px solid currentColor;outline-offset:6px}
+.tm{flex-basis:100%;font-size:.75rem;line-height:1.4}
