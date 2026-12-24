@@ -16,7 +16,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Lancet & Linen","alternateName":"Lanzett & Leinen","genre":["Simulation","Strategy"],"gamePlatform":["Windows","macOS","Linux"],"inLanguage":["en","de"],"url":"https://minh.systems/lancetlinengame/","image":"https://minh.systems/lancetlinengame/img/og.jpg","author":{"@type":"Organization","name":"Minh Nguyen Studios"}}</script>
 <script>(function(){var q=new URLSearchParams(location.search).get('lang');var s=null;try{s=localStorage.getItem('ll-lang')}catch(e){}var l=q||s||((navigator.language||'en').slice(0,2)==='de'?'de':'en');document.documentElement.lang=l==='de'?'de':'en';})();</script>
 </head>
@@ -24,6 +24,7 @@
 
 <nav class="nav" id="nav">
   <a class="brand" href="#top">Lancet &amp; Linen</a>
+  <a class="l" href="#trailer">Trailer</a>
   <a class="l" href="#game"><span data-l="en">The game</span><span data-l="de">Das Spiel</span></a>
   <a class="l" href="#world"><span data-l="en">The world</span><span data-l="de">Die Welt</span></a>
   <a class="l" href="#gallery"><span data-l="en">Screenshots</span><span data-l="de">Bilder</span></a>
@@ -44,13 +45,20 @@
       <a class="steam-logo" href="https://store.steampowered.com/app/5631050/" target="_blank" rel="noopener" aria-label="Lancet &amp; Linen – Steam"><img src="img/steam-logo-white.svg" alt="" width="169" height="52"></a>
       <div class="cta">
         <a class="btn" href="https://store.steampowered.com/app/5631050/" target="_blank" rel="noopener"><span data-l="en">Wishlist on Steam</span><span data-l="de">Auf die Steam-Wunschliste</span></a>
-        <a class="btn ghost" href="#game"><span data-l="en">Discover the game</span><span data-l="de">Mehr zum Spiel</span></a>
-        <a class="btn ghost" href="#gallery"><span data-l="en">See screenshots</span><span data-l="de">Bilder ansehen</span></a>
+        <a class="btn ghost" href="#trailer"><span data-l="en">Watch the trailer</span><span data-l="de">Trailer ansehen</span></a>
       </div>
       <p class="plat"><span data-l="en"><b><a href="https://store.steampowered.com/app/5631050/" target="_blank" rel="noopener">Coming to Steam in July 2027</a></b> for Windows, Mac (Apple Silicon) &amp; Linux · Steam Deck support in preparation · free demo available now · iPhone &amp; iPad planned</span><span data-l="de"><b><a href="https://store.steampowered.com/app/5631050/" target="_blank" rel="noopener">Ab Juli 2027 auf Steam</a></b> für Windows, Mac (Apple Silicon) &amp; Linux · Steam-Deck-Unterstützung in Vorbereitung · kostenlose Demo schon spielbar · iPhone &amp; iPad geplant</span></p>
     </div>
   </div>
 </header>
+
+<section id="trailer" class="kino">
+  <div class="wrap">
+    <h2 class="rv"><span data-l="en">The tooth has to come out</span><span data-l="de">Der Zahn muss raus</span></h2>
+    <div class="film"><video data-film="media/trailer_{l}_{h}.mp4" data-poster="media/trailer_{l}.webp" data-titel-de="Trailer zu Lanzett &amp; Leinen, 36 Sekunden" data-titel-en="Lancet &amp; Linen trailer, 36 seconds" poster="media/trailer_en.webp" controls playsinline preload="none"><source src="media/trailer_en_720.mp4" type="video/mp4"></video></div>
+    <p class="kino-text"><span data-l="en">36 seconds from the game, with sound. Scenes marked “in the full game” are not part of the free demo.</span><span data-l="de">36 Sekunden aus dem Spiel, mit Ton. Szenen mit dem Hinweis „Im Vollspiel“ sind nicht in der kostenlosen Demo.</span></p>
+  </div>
+</section>
 
 <section id="game">
   <div class="wrap">
@@ -62,7 +70,7 @@
     </p>
 
     <div class="row">
-      <div class="shot rv"><img src="img/shots/treatment.webp" alt="Examining a patient" loading="lazy" width="1600" height="900"></div>
+      <div class="schleife rv"><video data-schleife="media/untersuchung_{l}.mp4" data-poster="media/untersuchung_{l}.webp" poster="media/untersuchung_en.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
       <div class="rv">
         <h3><span data-l="en">Read the body, then decide</span><span data-l="de">Erst genau hinsehen, dann entscheiden</span></h3>
         <p><span data-l="en">Look, feel the pulse, read the urine and the tongue. Judge which humour is at work and pick from dozens of period arts — knowing a ★ is a clue, never a promise. Then name your fee: customary, more, less, or for God's reward — and the patient remembers how you dealt with them.</span><span data-l="de">Schau hin, fühl den Puls, prüf Harn und Zunge. Finde heraus, welcher Körpersaft vorherrscht, und wähle aus Dutzenden Künsten der Zeit. Ein ★ ist ein Hinweis, aber kein Versprechen. Dann nennst du deinen Lohn: den üblichen, mehr, weniger oder um Gotteslohn. Der Patient merkt sich, wie du mit ihm umgegangen bist.</span></p>
@@ -70,7 +78,7 @@
     </div>
 
     <div class="row flip">
-      <div class="shot rv"><img src="img/shots/vein.webp" alt="The bloodletting procedure" loading="lazy" width="1600" height="900"></div>
+      <div class="schleife rv"><video data-schleife="media/zahn_{l}.mp4" data-poster="media/zahn_{l}.webp" poster="media/zahn_en.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
       <div class="rv">
         <h3><span data-l="en">One clean stroke</span><span data-l="de">Ein sauberer Schnitt</span></h3>
         <p><span data-l="en">Bloodletting, tooth pulling, cupping, stitching, drawing an arrow, couching a cataract, setting a bone, cautery, the trepan — the hand-work is yours to perform. Choose the vein by the moon's sign, rock the tooth loose with the forceps in a steady rhythm, and feel the difference a trained hand makes.</span><span data-l="de">Aderlass, Zahnziehen, Schröpfen, Nähen, Pfeilziehen, Starstechen, Knocheneinrenken, Brennen, Trepanation: Die Eingriffe machst du selbst. Du wählst die Ader nach dem Stand des Mondes, ruckelst den Zahn mit der Zange in ruhigem Takt los und merkst, was eine geübte Hand ausmacht.</span></p>
@@ -78,7 +86,7 @@
     </div>
 
     <div class="row">
-      <div class="shot rv"><img src="img/shots/mortar.webp" alt="Mixing a remedy at the mortar" loading="lazy" width="1600" height="900"></div>
+      <div class="schleife rv"><video data-schleife="media/moerser_{l}.mp4" data-poster="media/moerser_{l}.webp" poster="media/moerser_en.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
       <div class="rv">
         <h3><span data-l="en">Hot, cold, moist, dry</span><span data-l="de">Warm, kalt, feucht, trocken</span></h3>
         <p><span data-l="en">At the mortar every simple pulls the mixture toward its own qualities. Sage, rose, poppy, honey, vinegar — balance them into wound drinks, salves and theriac, and sell what your own bench can make.</span><span data-l="de">Am Mörser zieht jede Zutat die Mischung ein Stück in ihre Richtung. Aus Salbei, Rose, Mohn, Honig und Essig mischst du ausgewogen Wundtrank, Salbe und Theriak. Was deine eigene Werkbank hergibt, verkaufst du.</span></p>
@@ -94,6 +102,10 @@
     </div>
   </div>
 </section>
+
+<div class="bad">
+  <div class="schleife"><video data-schleife="media/badestube_{l}.mp4" data-poster="media/badestube_{l}.webp" poster="media/badestube_en.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
+</div>
 
 <div class="quote">
   <div class="wrap rv">
@@ -134,6 +146,7 @@
     <ul>
       <li>Nürnberg</li><li>Bamberg</li><li>Würzburg</li><li>Rothenburg</li><li>Augsburg</li><li>Regensburg</li><li>Ulm</li><li>Frankfurt</li><li>Schwäbisch Hall</li><li><span data-l="en">…and the road between</span><span data-l="de">…und die Straße dazwischen</span></li>
     </ul>
+    <div class="schleife"><video data-schleife="media/karte_{l}.mp4" data-poster="media/karte_{l}.webp" poster="media/karte_en.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
   </div>
 </div>
 
@@ -189,6 +202,7 @@
 </footer>
 
 <div class="lb" id="lb"><img alt=""></div>
+<script src="film.js?v=1"></script>
 <script src="site.js"></script>
 </body>
 </html>
